@@ -3,6 +3,9 @@ class Solution(object):
         """
         :type n: int
         :rtype: bool
+
+        O(log n) по времени
+        O(log n) по памяти
         """
         a = set()
         while n != 1:

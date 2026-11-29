@@ -3,6 +3,9 @@ class Solution(object):
         """
         :type nums: List[int]
         :rtype: bool
+
+        O(n) по времени
+        O(n) по памяти
         """
         a = set(nums)
         if len(a) < len(nums):

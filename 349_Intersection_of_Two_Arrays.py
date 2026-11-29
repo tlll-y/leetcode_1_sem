@@ -4,6 +4,9 @@ class Solution(object):
         :type nums1: List[int]
         :type nums2: List[int]
         :rtype: List[int]
+
+        O(n + m) по времени
+        O(n + m) по памяти
         """
         a = set(nums1)
         b = set(nums2)

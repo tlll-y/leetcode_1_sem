@@ -3,6 +3,9 @@ class Solution(object):
         """
         :type numRows: int
         :rtype: List[List[int]]
+
+        O(n^2) по времени
+        O(n) по памяти
         """
         tr = [[1]]
         for i in range(1, numRows):

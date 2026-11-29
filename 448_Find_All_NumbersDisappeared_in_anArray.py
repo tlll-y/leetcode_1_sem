@@ -3,6 +3,9 @@ class Solution(object):
         """
         :type nums: List[int]
         :rtype: List[int]
+
+        O(n) по времени
+        O(n) по памяти
         """
         a = []
         b = set(nums)

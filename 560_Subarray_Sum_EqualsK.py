@@ -4,6 +4,9 @@ class Solution(object):
         :type nums: List[int]
         :type k: int
         :rtype: int
+
+        O(n) по времени
+        O(n) по памяти
         """
         d = {0: 1}
         pre_sm = 0

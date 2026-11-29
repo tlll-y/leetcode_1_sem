@@ -7,6 +7,9 @@ class Solution(object):
         :type nums: List[int]
         :type k: int
         :rtype: List[int]
+
+        O(n log n) по времени
+        O(n) по памяти
         """
         d = defaultdict(int)
         for x in nums:

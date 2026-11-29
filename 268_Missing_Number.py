@@ -3,6 +3,9 @@ class Solution(object):
         """
         :type nums: List[int]
         :rtype: int
+
+        O(n log n) по времени
+        O(n) по памяти
         """
         a = sorted(nums)
         b = list(range(len(nums) + 1))

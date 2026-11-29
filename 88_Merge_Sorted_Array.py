@@ -6,6 +6,8 @@ class Solution(object):
         :type nums2: List[int]
         :type n: int
         :rtype: None Do not return anything, modify nums1 in-place instead.
+        O(n + m) по времени
+        O(n + m) по памяти
         """
         nums1[m:] = nums2
         nums1.sort()

@@ -4,6 +4,8 @@ class Solution(object):
         :type nums: List[int]
         :type target: int
         :rtype: List[int]
+        O(n) по времени
+        O(n) по памяти
         """
         a = {}
         for i in range(len(nums)):

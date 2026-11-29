@@ -4,6 +4,9 @@ class Solution(object):
         :type nums: List[int]
         :type k: int
         :rtype: bool
+
+        O(n) по времени
+        O(n) по памяти
         """
         dist = {}
         for i in range(len(nums)):

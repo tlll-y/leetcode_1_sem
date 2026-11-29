@@ -4,6 +4,9 @@ class Solution(object):
         :type s: str
         :type t: str
         :rtype: bool
+
+        O(n + m) по времени
+        O(1) по памяти
         """
         a = {}
         b = {}

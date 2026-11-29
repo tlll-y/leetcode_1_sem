@@ -3,6 +3,9 @@ class Solution(object):
         """
         :type nums: List[int]
         :rtype: List[List[int]]
+
+        O(n^2) по времени
+        O(n^2) по памяти
         """
         nums.sort()
         res = set()
